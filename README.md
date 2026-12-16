@@ -50,9 +50,7 @@ tubes-array-vs-booth-multi-tugas/
 │   └── reports/                           # Laporan DRC, LVS, Manufacturability, STA, Power, & render PNG
 └── docs/
     ├── Laporan_Tugas_booth_mult_core.pdf  # Laporan lengkap (PDF)
-    ├── Laporan_Tugas_booth_mult_core.docx # Sumber laporan editable (Microsoft Word)
-    ├── PANDUAN_SCREENSHOT.md              # Panduan langkah demi langkah pengambilan screenshot
-    └── screenshots/                       # Folder penyimpanan screenshot hasil eksekusi
+    └── Laporan_Tugas_booth_mult_core.docx # Sumber laporan (Microsoft Word)
 ```
 
 ---
