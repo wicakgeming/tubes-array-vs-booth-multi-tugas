@@ -52,8 +52,3 @@ add wave -radix unsigned /tb_booth_mult_core/cycle_cnt
 # Jalankan 2600 ns pertama agar waveform directed, edge cases, & reset terlihat jelas
 run 2600 ns
 wave zoom range 0ns 2600ns
-echo "=========================================================================="
-echo " Waveform Phase 0-2 siap di-screenshot! ($STUDENT_ID)"
-echo " Ketik 'run -all' di Transcript untuk menyelesaikan 65.536 exhaustive sweep"
-echo " lalu ambil screenshot Transcript yang menampilkan OVERALL STATUS: PASS."
-echo "=========================================================================="
