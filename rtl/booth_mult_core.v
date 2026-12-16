@@ -1,10 +1,9 @@
 // =============================================================================
 // Module      : booth_mult_core
-// Description : 8-bit Signed Radix-4 Booth Multiplier (Pure Verilog-2001)
+// Description : 8-bit Signed Radix-4 Booth Multiplier
 //               Subsistem fungsional dari Tugas Besar ACK3DAB3 (Array vs Booth)
 //               Arsitektur FSM 4-state (IDLE -> LOAD -> CALC -> DONE), 4 siklus
 //               komputasi (iterasi Radix-4, 2 bit per siklus).
-// Standard    : IEEE 1364-2001 (Verilog-2001), 100% Synthesizable & Portable
 // Author      : Dimas Putro Wicaksono
 // NIM         : 101032580004
 // =============================================================================

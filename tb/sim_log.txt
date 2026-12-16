@@ -9,7 +9,6 @@ Reading pref.tcl
 # run -all
 # ============================================================================
 #  SELF-CHECKING TESTBENCH : booth_mult_core (8-Bit Signed Radix-4 Booth)
-#  Standard                : Verilog-2001 (IEEE 1364-2001)
 #  Author                  : Dimas Putro Wicaksono - 101032580004
 # ============================================================================
 # [PHASE 0] Initial Reset Check : PASS (product_out=0, done=0, cycle_cnt=0)

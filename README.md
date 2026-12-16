@@ -1,6 +1,6 @@
 # Implementasi RTL-to-GDSII Subsistem `booth_mult_core` (8-Bit Signed Radix-4 Booth Multiplier)
 
-Repository ini berisi implementasi lengkap satu subsistem fungsional dari Tugas Besar **ACK3DAB3 — Aplikasi Sistem Digital** (*Perbandingan Array Multiplier vs. Radix-4 Booth Multiplier*), yaitu **`booth_mult_core`** dalam standar **Verilog-2001 (IEEE 1364-2001)** yang 100% *synthesizable* dan portabel, dijalankan secara konsisten melalui seluruh tahapan:
+Repository ini berisi implementasi lengkap satu subsistem fungsional dari Tugas Besar **ACK3DAB3 — Aplikasi Sistem Digital** (*Perbandingan Array Multiplier vs. Radix-4 Booth Multiplier*), yaitu **`booth_mult_core`** dalam standar **Verilog-2001** yang *synthesizable* dan portabel, dijalankan secara konsisten melalui seluruh tahapan:
 
 1. **Penyusunan Modul RTL (`rtl/booth_mult_core.v`)** — Verilog-2001 murni, sinyal standar `clk` & `rst_n` (active-low), antarmuka konsisten dengan sistem utama.
 2. **Verifikasi Fungsional (`tb/tb_booth_mult_core.v`)** — *Self-checking testbench* Verilog-2001 mencakup uji reset, 15 kasus dasar & *edge cases*, uji protokol FSM & *mid-operation reset*, serta *exhaustive sweep* seluruh $256 \times 256 = 65.536$ kombinasi 8-bit *signed* (**100% PASS**).
