@@ -1,0 +1,51 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -do "run -all; quit -f" work.tb_booth_mult_core 
+# Start time: 21:23:55 on Dec 16,2026
+# Loading work.tb_booth_mult_core
+# Loading work.booth_mult_core
+# run -all
+# ============================================================================
+#  SELF-CHECKING TESTBENCH : booth_mult_core (8-Bit Signed Radix-4 Booth)
+#  Standard                : Verilog-2001 (IEEE 1364-2001)
+#  Author                  : [NAMA LENGKAP] - [NIM]
+# ============================================================================
+# [PHASE 0] Initial Reset Check : PASS (product_out=0, done=0, cycle_cnt=0)
+# ----------------------------------------------------------------------------
+# [PHASE 1] Directed Basic Operations & Edge Cases (Recorded to waveform.vcd)
+#   A=   0 | B=   0 | Exp=     0 (0x0000) | Got=     0 (0x0000) | Cyc=4 | PASS
+#   A=   0 | B= 127 | Exp=     0 (0x0000) | Got=     0 (0x0000) | Cyc=4 | PASS
+#   A=-128 | B=   0 | Exp=     0 (0x0000) | Got=     0 (0x0000) | Cyc=4 | PASS
+#   A=   1 | B=   1 | Exp=     1 (0x0001) | Got=     1 (0x0001) | Cyc=4 | PASS
+#   A=  -1 | B=  -1 | Exp=     1 (0x0001) | Got=     1 (0x0001) | Cyc=4 | PASS
+#   A=  15 | B=  10 | Exp=   150 (0x0096) | Got=   150 (0x0096) | Cyc=4 | PASS
+#   A=  15 | B= -10 | Exp=  -150 (0xff6a) | Got=  -150 (0xff6a) | Cyc=4 | PASS
+#   A= -42 | B=  37 | Exp= -1554 (0xf9ee) | Got= -1554 (0xf9ee) | Cyc=4 | PASS
+#   A= -25 | B= -13 | Exp=   325 (0x0145) | Got=   325 (0x0145) | Cyc=4 | PASS
+#   A= 127 | B= 127 | Exp= 16129 (0x3f01) | Got= 16129 (0x3f01) | Cyc=4 | PASS
+#   A=-128 | B= 127 | Exp=-16256 (0xc080) | Got=-16256 (0xc080) | Cyc=4 | PASS
+#   A= 127 | B=-128 | Exp=-16256 (0xc080) | Got=-16256 (0xc080) | Cyc=4 | PASS
+#   A=-128 | B=-128 | Exp= 16384 (0x4000) | Got= 16384 (0x4000) | Cyc=4 | PASS
+#   A=-128 | B=  -1 | Exp=   128 (0x0080) | Got=   128 (0x0080) | Cyc=4 | PASS
+#   A= 127 | B=  -1 | Exp=  -127 (0xff81) | Got=  -127 (0xff81) | Cyc=4 | PASS
+# ----------------------------------------------------------------------------
+# [PHASE 2] FSM Protocol & Mid-Operation Async Reset Tests
+#   [PASS] Hold-in-DONE protocol check (done held while start=1, released when start=0)
+#   [PASS] Mid-CALC async reset check (registers cleared immediately)
+#   A= -64 | B=  32 | Exp= -2048 (0xf800) | Got= -2048 (0xf800) | Cyc=4 | PASS
+# ----------------------------------------------------------------------------
+# [PHASE 3] Exhaustive Sweep: 256 x 256 = 65,536 Signed Combinations
+# ============================================================================
+#  VERIFICATION SUMMARY (booth_mult_core)
+#    Directed & Edge Cases : 16 tested, 0 errors -> PASS
+#    Protocol & Reset      : 3 tested, 0 errors -> PASS
+#    Exhaustive Sweep      : 65536 tested, prod_err=0, cyc_err=0 -> PASS
+# ----------------------------------------------------------------------------
+#  OVERALL TESTBENCH STATUS : PASS (100% VERIFIED)
+# ============================================================================
+# ** Note: $finish    : tb/tb_booth_mult_core.v(354)
+#    Time: 9177591 ns  Iteration: 0  Instance: /tb_booth_mult_core
+# End time: 21:23:57 on Dec 16,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

@@ -1,0 +1,36 @@
+# ModelSim / Questa temporary files
+work/
+tb/work/
+*.wlf
+transcript
+*.vstf
+modelsim.ini
+
+# Icarus Verilog / Verilator
+*.vvp
+obj_dir/
+
+# Quartus temporary build directories (saved reports live in fpga/reports/)
+fpga/db/
+fpga/incremental_db/
+fpga/output_files/
+fpga/simulation/
+fpga/greybox_tmp/
+fpga/*.qws
+fpga/*.rpt
+fpga/*.summary
+fpga/*.jdi
+fpga/*.smsg
+fpga/*.pin
+fpga/*.sof
+fpga/*.done
+fpga/c5_pin_model_dump.txt
+
+# LibreLane raw working runs (curated final GDS + reports live in asic/final/ and asic/reports/)
+asic/runs/
+
+# OS & Python cache
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
