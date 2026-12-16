@@ -5,9 +5,8 @@
 //               Arsitektur FSM 4-state (IDLE -> LOAD -> CALC -> DONE), 4 siklus
 //               komputasi (iterasi Radix-4, 2 bit per siklus).
 // Standard    : IEEE 1364-2001 (Verilog-2001), 100% Synthesizable & Portable
-// Author      : [NAMA LENGKAP]
-// NIM         : [NIM]
-// Kelas       : [KELAS]
+// Author      : Dimas Putro Wicaksono
+// NIM         : 101032580004
 // =============================================================================
 
 module booth_mult_core (

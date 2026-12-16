@@ -8,9 +8,8 @@
 //                           Mid-Operation Reset
 //               - Phase 3 : Exhaustive Sweep 256 x 256 = 65.536 kombinasi signed
 // Standard    : IEEE 1364-2001 (Verilog-2001)
-// Author      : [NAMA LENGKAP]
-// NIM         : [NIM]
-// Kelas       : [KELAS]
+// Author      : Dimas Putro Wicaksono
+// NIM         : 101032580004
 // =============================================================================
 
 `timescale 1ns/1ps
@@ -275,7 +274,7 @@ module tb_booth_mult_core;
         $display("============================================================================");
         $display(" SELF-CHECKING TESTBENCH : booth_mult_core (8-Bit Signed Radix-4 Booth)");
         $display(" Standard                : Verilog-2001 (IEEE 1364-2001)");
-        $display(" Author                  : [NAMA LENGKAP] - [NIM]");
+        $display(" Author                  : Dimas Putro Wicaksono - 101032580004");
         $display("============================================================================");
 
         // Phase 0: Verifikasi kondisi reset awal

@@ -3,14 +3,14 @@ Reading pref.tcl
 # 2020.1
 
 # vsim -c -do "run -all; quit -f" work.tb_booth_mult_core 
-# Start time: 21:23:55 on Dec 16,2026
+# Start time: 22:02:04 on Dec 16,2026
 # Loading work.tb_booth_mult_core
 # Loading work.booth_mult_core
 # run -all
 # ============================================================================
 #  SELF-CHECKING TESTBENCH : booth_mult_core (8-Bit Signed Radix-4 Booth)
 #  Standard                : Verilog-2001 (IEEE 1364-2001)
-#  Author                  : [NAMA LENGKAP] - [NIM]
+#  Author                  : Dimas Putro Wicaksono - 101032580004
 # ============================================================================
 # [PHASE 0] Initial Reset Check : PASS (product_out=0, done=0, cycle_cnt=0)
 # ----------------------------------------------------------------------------
@@ -45,7 +45,7 @@ Reading pref.tcl
 # ----------------------------------------------------------------------------
 #  OVERALL TESTBENCH STATUS : PASS (100% VERIFIED)
 # ============================================================================
-# ** Note: $finish    : tb/tb_booth_mult_core.v(354)
+# ** Note: $finish    : tb/tb_booth_mult_core.v(353)
 #    Time: 9177591 ns  Iteration: 0  Instance: /tb_booth_mult_core
-# End time: 21:23:57 on Dec 16,2026, Elapsed time: 0:00:02
+# End time: 22:02:09 on Dec 16,2026, Elapsed time: 0:00:05
 # Errors: 0, Warnings: 0

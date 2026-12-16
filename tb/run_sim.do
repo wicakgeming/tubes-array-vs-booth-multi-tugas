@@ -11,7 +11,7 @@
 #   2. Di jendela Transcript ketik: do tb/run_sim.do
 # ==============================================================================
 
-set STUDENT_ID "[ISI NAMA LENGKAP - NIM ANDA]"
+set STUDENT_ID "Dimas Putro Wicaksono - 101032580004"
 
 if {[file exists work]} {
     vdel -lib work -all

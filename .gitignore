@@ -29,8 +29,9 @@ fpga/c5_pin_model_dump.txt
 # LibreLane raw working runs (curated final GDS + reports live in asic/final/ and asic/reports/)
 asic/runs/
 
-# OS & Python cache
+# OS, Office lock files & Python cache
 __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+~$*.docx
