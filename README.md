@@ -1,11 +1,11 @@
 # Implementasi RTL-to-GDSII Subsistem `booth_mult_core` (8-Bit Signed Radix-4 Booth Multiplier)
 
-Repository ini berisi implementasi lengkap satu subsistem fungsional dari Tugas Besar **ACK3DAB3 — Aplikasi Sistem Digital** (*Perbandingan Array Multiplier vs. Radix-4 Booth Multiplier*), yaitu **`booth_mult_core`** dalam standar **Verilog-2001** yang *synthesizable* dan portabel, dijalankan secara konsisten melalui seluruh tahapan:
+Repository ini berisi implementasi lengkap satu subsistem fungsional dari Tugas Besar **ACK3DAB3 — Aplikasi Sistem Digital** (*Perbandingan Array Multiplier vs. Radix-4 Booth Multiplier*), yaitu **`booth_mult_core`** dengan tahapan:
 
-1. **Penyusunan Modul RTL (`rtl/booth_mult_core.v`)** — Verilog-2001 murni, sinyal standar `clk` & `rst_n` (active-low), antarmuka konsisten dengan sistem utama.
-2. **Verifikasi Fungsional (`tb/tb_booth_mult_core.v`)** — *Self-checking testbench* Verilog-2001 mencakup uji reset, 15 kasus dasar & *edge cases*, uji protokol FSM & *mid-operation reset*, serta *exhaustive sweep* seluruh $256 \times 256 = 65.536$ kombinasi 8-bit *signed* (**100% PASS**).
+1. **Penyusunan Modul RTL (`rtl/booth_mult_core.v`)**, sinyal standar `clk` & `rst_n`.
+2. **Verifikasi Fungsional (`tb/tb_booth_mult_core.v`)** — *Self-checking testbench* mencakup uji reset, 15 kasus dasar & *edge cases*, uji protokol FSM & *mid-operation reset*, serta *exhaustive sweep* seluruh $256 \times 256 = 65.536$ kombinasi 8-bit *signed*.
 3. **Sintesis & Timing FPGA (Intel Quartus Prime 25.1 Lite)** — Target **Cyclone V `5CSEMA6F31C6`**, *clock constraint* `20,000 ns` (`50 MHz`).
-4. **Aliran Fisik RTL-to-GDSII (LibreLane v3.0.17 / PDK `sky130A`)** — Memakai berkas RTL yang sama (`rtl/booth_mult_core.v`) hingga menghasilkan tata letak akhir `asic/final/gds/booth_mult_core.gds` yang bersih dari pelanggaran **DRC, LVS, Antenna, dan Timing (Setup/Hold)**.
+4. **Aliran Fisik RTL-to-GDSII (LibreLane v3.0.17 / PDK `sky130A`)** — Memakai berkas RTL yang sama (`rtl/booth_mult_core.v`) hingga menghasilkan tata letak akhir `asic/final/gds/booth_mult_core.gds` **DRC, LVS, Antenna, dan Timing (Setup/Hold)**.
 
 ---
 
