@@ -49,8 +49,7 @@ tubes-array-vs-booth-multi-tugas/
 │   │   └── metrics.json                   # Seluruh metrik signoff LibreLane
 │   └── reports/                           # Laporan DRC, LVS, Manufacturability, STA, Power, & render PNG
 └── docs/
-    ├── Laporan_Tugas_booth_mult_core.pdf  # Laporan lengkap (PDF)
-    └── Laporan_Tugas_booth_mult_core.docx # Sumber laporan (Microsoft Word)
+    └── Laporan_Tugas_booth_mult_core.pdf  # Laporan lengkap (PDF)
 ```
 
 ---
