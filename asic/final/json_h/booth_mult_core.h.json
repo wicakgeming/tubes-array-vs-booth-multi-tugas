@@ -1,0 +1,1926 @@
+{
+  "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+  "modules": {
+    "booth_mult_core": {
+      "attributes": {
+        "hdlname": "booth_mult_core",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:13.1-140.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst_n": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "start": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "a_in": {
+          "direction": "input",
+          "signed": 1,
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12 ]
+        },
+        "b_in": {
+          "direction": "input",
+          "signed": 1,
+          "bits": [ 13, 14, 15, 16, 17, 18, 19, 20 ]
+        },
+        "product_out": {
+          "direction": "output",
+          "signed": 1,
+          "bits": [ 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 ]
+        },
+        "done": {
+          "direction": "output",
+          "bits": [ 37 ]
+        },
+        "cycle_cnt": {
+          "direction": "output",
+          "bits": [ 38, 39, 40, 41 ]
+        }
+      },
+      "cells": {
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:57$2": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000001010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:57.38-57.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43, 44, 45, 46, 47, 48, 49, 49, 49 ],
+            "B": [ 50, 51, 52, 53, 54, 55, 56, 57, 57, 57 ],
+            "Y": [ 58, 59, 60, 61, 62, 63, 64, 65, 66, 67 ]
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:58$4": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000001010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:58.38-58.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43, 44, 45, 46, 47, 48, 49, 49, 49 ],
+            "B": [ "0", 50, 51, 52, 53, 54, 55, 56, 57, 57 ],
+            "Y": [ 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 ]
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:92$10": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:92.34-92.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ "1", "0" ],
+            "Y": [ 80, 81 ]
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:93$11": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:93.34-93.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38, 39, 40, 41 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 82, 83, 84, 85 ]
+          }
+        },
+        "$eq$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124$14": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124.21-124.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ "1", "1" ],
+            "Y": [ 86 ]
+          }
+        },
+        "$eq$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94$12": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94.25-94.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ "1", "1" ],
+            "Y": [ 87 ]
+          }
+        },
+        "$procdff$103": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 88, 89 ],
+            "Q": [ 78, 79 ]
+          }
+        },
+        "$procdff$78": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105 ],
+            "Q": [ 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 ]
+          }
+        },
+        "$procdff$83": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 106, 107, 108, 109 ],
+            "Q": [ 38, 39, 40, 41 ]
+          }
+        },
+        "$procdff$88": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 110, 111 ],
+            "Q": [ 112, 113 ]
+          }
+        },
+        "$procdff$93": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 114, 115, 116, 117, 118, 119, 120, 121 ],
+            "Q": [ 50, 51, 52, 53, 54, 55, 56, 57 ]
+          }
+        },
+        "$procdff$98": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00000000000000000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000010001"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138 ],
+            "Q": [ 139, 140, 141, 142, 143, 144, 145, 146, 147, 42, 43, 44, 45, 46, 47, 48, 49 ]
+          }
+        },
+        "$procmux$17": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:130.21-130.27|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:130.17-132.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0" ],
+            "B": [ 112, 113 ],
+            "S": [ 4 ],
+            "Y": [ 148, 149 ]
+          }
+        },
+        "$procmux$19": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x" ],
+            "B": [ 148, 149 ],
+            "S": [ 150 ],
+            "Y": [ 151, 152 ]
+          }
+        },
+        "$procmux$20_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "1" ],
+            "Y": [ 150 ]
+          }
+        },
+        "$procmux$23": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124.21-124.37|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124.17-126.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "1" ],
+            "S": [ 86 ],
+            "Y": [ 153, 154 ]
+          }
+        },
+        "$procmux$25": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:122.16-122.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x" ],
+            "B": [ 153, 154 ],
+            "S": [ 155 ],
+            "Y": [ 156, 157 ]
+          }
+        },
+        "$procmux$26_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:122.16-122.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 155 ]
+          }
+        },
+        "$procmux$31": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:116.21-116.26|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:116.17-118.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "S": [ 4 ],
+            "Y": [ 158, 159 ]
+          }
+        },
+        "$procmux$33": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.21-114.21|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x" ],
+            "B": [ 158, 159 ],
+            "S": [ 160 ],
+            "Y": [ 161, 162 ]
+          }
+        },
+        "$procmux$34_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.21-114.21|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "Y": [ 160 ]
+          }
+        },
+        "$procmux$35": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000100",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x" ],
+            "B": [ 151, 152, 156, 157, "0", "1", 161, 162 ],
+            "S": [ 163, 164, 165, 166 ],
+            "Y": [ 110, 111 ]
+          }
+        },
+        "$procmux$36_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "1" ],
+            "Y": [ 163 ]
+          }
+        },
+        "$procmux$37_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:122.16-122.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 164 ]
+          }
+        },
+        "$procmux$38_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:119.16-119.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 165 ]
+          }
+        },
+        "$procmux$39_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.21-114.21|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "Y": [ 166 ]
+          }
+        },
+        "$procmux$40": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000100",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ "1", "0", "0", "0" ],
+            "S": [ 167, 168, 169, 170 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$procmux$41_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:127.16-127.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "1" ],
+            "Y": [ 167 ]
+          }
+        },
+        "$procmux$42_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:122.16-122.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 168 ]
+          }
+        },
+        "$procmux$43_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:119.16-119.16|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 169 ]
+          }
+        },
+        "$procmux$44_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.21-114.21|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:114.9-137.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$procmux$46": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000011",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ 80, 81, "0", "0", "0", "0" ],
+            "S": [ 171, 172, 173 ],
+            "Y": [ 88, 89 ]
+          }
+        },
+        "$procmux$47_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 171 ]
+          }
+        },
+        "$procmux$48_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:82.20-82.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 172 ]
+          }
+        },
+        "$procmux$49_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.25-78.25|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "Y": [ 173 ]
+          }
+        },
+        "$procmux$51": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000010001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141, 142, 143, 144, 145, 146, 147, 42, 43, 44, 45, 46, 47, 48, 49 ],
+            "B": [ 141, 142, 143, 144, 145, 146, 147, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, "0", 13, 14, 15, 16, 17, 18, 19, 20, "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 184, 185 ],
+            "Y": [ 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138 ]
+          }
+        },
+        "$procmux$52_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 184 ]
+          }
+        },
+        "$procmux$53_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:82.20-82.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 185 ]
+          }
+        },
+        "$procmux$56": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:82.20-82.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50, 51, 52, 53, 54, 55, 56, 57 ],
+            "B": [ 5, 6, 7, 8, 9, 10, 11, 12 ],
+            "S": [ 186 ],
+            "Y": [ 114, 115, 116, 117, 118, 119, 120, 121 ]
+          }
+        },
+        "$procmux$57_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:82.20-82.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 186 ]
+          }
+        },
+        "$procmux$59": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000011",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38, 39, 40, 41 ],
+            "B": [ 82, 83, 84, 85, "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 187, 188, 189 ],
+            "Y": [ 106, 107, 108, 109 ]
+          }
+        },
+        "$procmux$60_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 187 ]
+          }
+        },
+        "$procmux$61_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:82.20-82.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "1", "0" ],
+            "Y": [ 188 ]
+          }
+        },
+        "$procmux$62_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.25-78.25|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "Y": [ 189 ]
+          }
+        },
+        "$procmux$64": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94.25-94.41|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94.21-96.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 ],
+            "B": [ 142, 143, 144, 145, 146, 147, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 ],
+            "S": [ 87 ],
+            "Y": [ 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205 ]
+          }
+        },
+        "$procmux$66": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 ],
+            "B": [ 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205 ],
+            "S": [ 206 ],
+            "Y": [ 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105 ]
+          }
+        },
+        "$procmux$67_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:88.20-88.20|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:78.13-104.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 112, 113 ],
+            "B": [ "0", "1" ],
+            "Y": [ 206 ]
+          }
+        },
+        "$procmux$68": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000101",
+            "WIDTH": "00000000000000000000000000001010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.60-59.60|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "B": [ 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 42, 43, 44, 45, 46, 47, 48, 49, 49, 49 ],
+            "S": [ 227, 228, 229, 230, 231 ],
+            "Y": [ 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 ]
+          }
+        },
+        "$procmux$69_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.60-59.60|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 232, 233 ],
+            "Y": [ 227 ]
+          }
+        },
+        "$procmux$69_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.60-59.60|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 232 ]
+          }
+        },
+        "$procmux$69_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.60-59.60|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 233 ]
+          }
+        },
+        "$procmux$70_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:58.60-58.60|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 228 ]
+          }
+        },
+        "$procmux$71_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:57.52-57.52|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 229 ]
+          }
+        },
+        "$procmux$72_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:56.44-56.44|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 234, 235 ],
+            "Y": [ 230 ]
+          }
+        },
+        "$procmux$72_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:56.44-56.44|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 234 ]
+          }
+        },
+        "$procmux$72_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:56.44-56.44|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 235 ]
+          }
+        },
+        "$procmux$73_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.26-55.26|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 236, 237 ],
+            "Y": [ 231 ]
+          }
+        },
+        "$procmux$73_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.26-55.26|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$procmux$73_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.26-55.26|/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:55.9-62.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 139, 140, 141 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 237 ]
+          }
+        },
+        "$sub$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59$6": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000001010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.38-59.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43, 44, 45, 46, 47, 48, 49, 49, 49 ],
+            "B": [ "0", 50, 51, 52, 53, 54, 55, 56, 57, 57 ],
+            "Y": [ 217, 218, 219, 220, 221, 222, 223, 224, 225, 226 ]
+          }
+        },
+        "$sub$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:60$7": {
+          "hide_name": 1,
+          "type": "$sub",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000001010",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000001010",
+            "Y_WIDTH": "00000000000000000000000000001010"
+          },
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:60.38-60.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 42, 43, 44, 45, 46, 47, 48, 49, 49, 49 ],
+            "B": [ 50, 51, 52, 53, 54, 55, 56, 57, 57, 57 ],
+            "Y": [ 207, 208, 209, 210, 211, 212, 213, 214, 215, 216 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\acc[16:0]": {
+          "hide_name": 1,
+          "bits": [ 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          }
+        },
+        "$0\\cycle_cnt[3:0]": {
+          "hide_name": 1,
+          "bits": [ 106, 107, 108, 109 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          }
+        },
+        "$0\\iter_cnt[1:0]": {
+          "hide_name": 1,
+          "bits": [ 88, 89 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          }
+        },
+        "$0\\m_reg[7:0]": {
+          "hide_name": 1,
+          "bits": [ 114, 115, 116, 117, 118, 119, 120, 121 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          }
+        },
+        "$0\\product_out[15:0]": {
+          "hide_name": 1,
+          "bits": [ 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:68.5-106.8"
+          }
+        },
+        "$2\\next_state[1:0]": {
+          "hide_name": 1,
+          "bits": [ 161, 162 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:111.5-138.8"
+          }
+        },
+        "$3\\next_state[1:0]": {
+          "hide_name": 1,
+          "bits": [ 156, 157 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:111.5-138.8"
+          }
+        },
+        "$4\\next_state[1:0]": {
+          "hide_name": 1,
+          "bits": [ 151, 152 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:111.5-138.8"
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:57$2_Y": {
+          "hide_name": 1,
+          "bits": [ 58, 59, 60, 61, 62, 63, 64, 65, 66, 67 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:57.38-57.51"
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:58$4_Y": {
+          "hide_name": 1,
+          "bits": [ 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:58.38-58.59"
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:92$10_Y": {
+          "hide_name": 1,
+          "bits": [ 80, 81 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:92.34-92.49"
+          }
+        },
+        "$add$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:93$11_Y": {
+          "hide_name": 1,
+          "bits": [ 82, 83, 84, 85 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:93.34-93.50"
+          }
+        },
+        "$eq$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124$14_Y": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:124.21-124.37"
+          }
+        },
+        "$eq$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94$12_Y": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:94.25-94.41"
+          }
+        },
+        "$procmux$17_Y": {
+          "hide_name": 1,
+          "bits": [ 148, 149 ],
+          "attributes": {
+          }
+        },
+        "$procmux$20_CMP": {
+          "hide_name": 1,
+          "bits": [ 150 ],
+          "attributes": {
+          }
+        },
+        "$procmux$23_Y": {
+          "hide_name": 1,
+          "bits": [ 153, 154 ],
+          "attributes": {
+          }
+        },
+        "$procmux$26_CMP": {
+          "hide_name": 1,
+          "bits": [ 155 ],
+          "attributes": {
+          }
+        },
+        "$procmux$31_Y": {
+          "hide_name": 1,
+          "bits": [ 158, 159 ],
+          "attributes": {
+          }
+        },
+        "$procmux$34_CMP": {
+          "hide_name": 1,
+          "bits": [ 160 ],
+          "attributes": {
+          }
+        },
+        "$procmux$36_CMP": {
+          "hide_name": 1,
+          "bits": [ 163 ],
+          "attributes": {
+          }
+        },
+        "$procmux$37_CMP": {
+          "hide_name": 1,
+          "bits": [ 164 ],
+          "attributes": {
+          }
+        },
+        "$procmux$38_CMP": {
+          "hide_name": 1,
+          "bits": [ 165 ],
+          "attributes": {
+          }
+        },
+        "$procmux$39_CMP": {
+          "hide_name": 1,
+          "bits": [ 166 ],
+          "attributes": {
+          }
+        },
+        "$procmux$41_CMP": {
+          "hide_name": 1,
+          "bits": [ 167 ],
+          "attributes": {
+          }
+        },
+        "$procmux$42_CMP": {
+          "hide_name": 1,
+          "bits": [ 168 ],
+          "attributes": {
+          }
+        },
+        "$procmux$43_CMP": {
+          "hide_name": 1,
+          "bits": [ 169 ],
+          "attributes": {
+          }
+        },
+        "$procmux$44_CMP": {
+          "hide_name": 1,
+          "bits": [ 170 ],
+          "attributes": {
+          }
+        },
+        "$procmux$47_CMP": {
+          "hide_name": 1,
+          "bits": [ 171 ],
+          "attributes": {
+          }
+        },
+        "$procmux$48_CMP": {
+          "hide_name": 1,
+          "bits": [ 172 ],
+          "attributes": {
+          }
+        },
+        "$procmux$49_CMP": {
+          "hide_name": 1,
+          "bits": [ 173 ],
+          "attributes": {
+          }
+        },
+        "$procmux$52_CMP": {
+          "hide_name": 1,
+          "bits": [ 184 ],
+          "attributes": {
+          }
+        },
+        "$procmux$53_CMP": {
+          "hide_name": 1,
+          "bits": [ 185 ],
+          "attributes": {
+          }
+        },
+        "$procmux$57_CMP": {
+          "hide_name": 1,
+          "bits": [ 186 ],
+          "attributes": {
+          }
+        },
+        "$procmux$60_CMP": {
+          "hide_name": 1,
+          "bits": [ 187 ],
+          "attributes": {
+          }
+        },
+        "$procmux$61_CMP": {
+          "hide_name": 1,
+          "bits": [ 188 ],
+          "attributes": {
+          }
+        },
+        "$procmux$62_CMP": {
+          "hide_name": 1,
+          "bits": [ 189 ],
+          "attributes": {
+          }
+        },
+        "$procmux$64_Y": {
+          "hide_name": 1,
+          "bits": [ 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205 ],
+          "attributes": {
+          }
+        },
+        "$procmux$67_CMP": {
+          "hide_name": 1,
+          "bits": [ 206 ],
+          "attributes": {
+          }
+        },
+        "$procmux$69_CMP": {
+          "hide_name": 1,
+          "bits": [ 232, 233 ],
+          "attributes": {
+          }
+        },
+        "$procmux$69_CTRL": {
+          "hide_name": 1,
+          "bits": [ 227 ],
+          "attributes": {
+          }
+        },
+        "$procmux$70_CMP": {
+          "hide_name": 1,
+          "bits": [ 228 ],
+          "attributes": {
+          }
+        },
+        "$procmux$71_CMP": {
+          "hide_name": 1,
+          "bits": [ 229 ],
+          "attributes": {
+          }
+        },
+        "$procmux$72_CMP": {
+          "hide_name": 1,
+          "bits": [ 234, 235 ],
+          "attributes": {
+          }
+        },
+        "$procmux$72_CTRL": {
+          "hide_name": 1,
+          "bits": [ 230 ],
+          "attributes": {
+          }
+        },
+        "$procmux$73_CMP": {
+          "hide_name": 1,
+          "bits": [ 236, 237 ],
+          "attributes": {
+          }
+        },
+        "$procmux$73_CTRL": {
+          "hide_name": 1,
+          "bits": [ 231 ],
+          "attributes": {
+          }
+        },
+        "$sub$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59$6_Y": {
+          "hide_name": 1,
+          "bits": [ 217, 218, 219, 220, 221, 222, 223, 224, 225, 226 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:59.38-59.59"
+          }
+        },
+        "$sub$/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:60$7_Y": {
+          "hide_name": 1,
+          "bits": [ 207, 208, 209, 210, 211, 212, 213, 214, 215, 216 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:60.38-60.51"
+          }
+        },
+        "a_in": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:17.31-17.35"
+          }
+        },
+        "a_next": {
+          "hide_name": 0,
+          "bits": [ 174, 175, 176, 177, 178, 179, 180, 181, 182, 183 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:47.23-47.29"
+          }
+        },
+        "acc": {
+          "hide_name": 0,
+          "bits": [ 139, 140, 141, 142, 143, 144, 145, 146, 147, 42, 43, 44, 45, 46, 47, 48, 49 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:39.23-39.26"
+          }
+        },
+        "b_in": {
+          "hide_name": 0,
+          "bits": [ 13, 14, 15, 16, 17, 18, 19, 20 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:18.31-18.35"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:14.31-14.34"
+          }
+        },
+        "cycle_cnt": {
+          "hide_name": 0,
+          "bits": [ 38, 39, 40, 41 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:21.31-21.40"
+          }
+        },
+        "done": {
+          "hide_name": 0,
+          "bits": [ 37 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:20.31-20.35"
+          }
+        },
+        "iter_cnt": {
+          "hide_name": 0,
+          "bits": [ 78, 79 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:40.23-40.31"
+          }
+        },
+        "m_reg": {
+          "hide_name": 0,
+          "bits": [ 50, 51, 52, 53, 54, 55, 56, 57 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:38.23-38.28"
+          }
+        },
+        "next_state": {
+          "hide_name": 0,
+          "bits": [ 110, 111 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:33.15-33.25"
+          }
+        },
+        "product_out": {
+          "hide_name": 0,
+          "bits": [ 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:19.31-19.42"
+          }
+        },
+        "rst_n": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:15.31-15.36"
+          }
+        },
+        "start": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:16.31-16.36"
+          }
+        },
+        "state": {
+          "hide_name": 0,
+          "bits": [ 112, 113 ],
+          "attributes": {
+            "src": "/home/cul/booth_mult_core_asic/rtl/booth_mult_core.v:32.15-32.20"
+          }
+        }
+      }
+    }
+  }
+}

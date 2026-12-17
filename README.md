@@ -44,10 +44,13 @@ tubes-array-vs-booth-multi-tugas/
 │   ├── config.json                        # Konfigurasi LibreLane
 │   ├── final/
 │   │   ├── gds/booth_mult_core.gds        # Berkas tata letak akhir GDSII
-│   │   ├── lef/booth_mult_core.lef        # Abstract LEF
-│   │   ├── nl/booth_mult_core.nl.v        # Post-PnR gate-level netlist
-│   │   └── metrics.json                   # Seluruh metrik signoff LibreLane
-│   └── reports/                           # Laporan DRC, LVS, Manufacturability, STA, Power, & render PNG
+│   │   ├── klayout_gds/                   # GDSII streamout KLayout
+│   │   ├── def/, lef/, lib/, sdc/, sdf/   # View fisik, timing library, & delay signoff (9 PVT corners)
+│   │   ├── spef/, spice/, mag/, odb/      # Ekstraksi parasitik RC, SPICE LVS, Magic, & OpenDB
+│   │   ├── nl/, pnl/, vh/, json_h/        # Gate-level netlist & powered netlist pasca-PnR
+│   │   ├── render/booth_mult_core.png     # Render gambar tata letak GDSII
+│   │   └── metrics.json & metrics.csv     # Seluruh metrik signoff LibreLane
+│   └── reports/                           # Laporan DRC (Magic & KLayout), LVS, STA, Power, IR Drop, & Yosys
 └── docs/
     └── Laporan_Tugas_booth_mult_core.pdf  # Laporan
 ```
