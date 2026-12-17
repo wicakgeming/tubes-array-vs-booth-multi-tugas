@@ -1,4 +1,4 @@
-# Implementasi RTL-to-GDSII Subsistem `booth_mult_core` (8-Bit Signed Radix-4 Booth Multiplier)
+# Implementasi RTL-to-GDSII Subsistem (8-Bit Signed Radix-4 Booth Multiplier)
 
 Repository ini berisi implementasi lengkap satu subsistem fungsional dari Tugas Besar **ACK3DAB3 — Aplikasi Sistem Digital** (*Perbandingan Array Multiplier vs. Radix-4 Booth Multiplier*), yaitu **`booth_mult_core`** dengan tahapan:
 
